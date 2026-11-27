@@ -1,7 +1,7 @@
 -- ─────────────────────────────────────────────────────────────────────────────
 -- Vox AI Supabase Seed
 -- Project: citniicxkmazxuosauxy
--- Apply via antigravity Supabase MCP (or psql session pooler).
+-- Apply via Supabase SQL editor or psql session pooler.
 -- Idempotent: ON CONFLICT DO NOTHING on every INSERT.
 -- ─────────────────────────────────────────────────────────────────────────────
 
